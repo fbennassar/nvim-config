@@ -1,0 +1,12 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+.repro.lua
+.lazy.lua
+/lazy-lock.json
+/plugin
